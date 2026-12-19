@@ -1,4 +1,4 @@
-﻿# Project status
+# Project status
 
 ## Project identity and authority (R01)
 
@@ -15,13 +15,21 @@ The remote baseline is commit 578a6d6595ccd28fc7e656e8d7d1df65f3857a75 on main, 
 
 ## Work (R04)
 
-- ACCP installation: validate the pinned package and mapping, publish the isolated installation, verify remote persistence, and test fresh-agent continuation.
+- ACCP installation: completed structural and semantic mapping review, published isolated installation, verified remote persistence, and passed the independent read-only fresh-agent continuation retest. See validation evidence below.
 - Domain work: no activity defined.
 
 ## Recovery pointer (R05)
 
-Continue ACCP adoption by checking the installed package and remote main, then conduct the independent fresh-agent continuation test. Record its outcome before claiming successful adoption. The next domain action is to confirm project objective, scope, owner and first bounded work item with the requester.
+ACCP installation and the applicable independent read-only continuation test are complete. The next domain action is to confirm project objective, scope, owner and first bounded work item with the requester.
 
 ## Outputs (R06)
 
 The repository README is the existing artifact. The ACCP package and mapping are governed by R08. No domain deliverables have been recorded.
+
+## ACCP validation evidence (R04/R07)
+
+- 2026-12-19, Codex on Windows, Python 3.13.5. Official dry-run and installation passed. Structural validation passed; all 12 protocol files match the pinned source Git blobs and the published upstream tested package inventory SHA-256 f68fe5ad8214a80c4b90b2d2ea4705627518f64cdaa220d31f3fe4e471a6b53d.
+- Installation commit d361c47d84f7541fd3fc1006cc00b22323d1bbff was verified reachable at origin/main; the official checkpoint verifier confirmed all 17 changed paths matched.
+- First independent Codex agent (no prior conversation) recovered the correct records from Git objects, but working-tree access and remote network verification were blocked. Windows installer staging permissions were corrected by restoring the exact committed package with normal workspace inheritance; structural validation then passed under normal access.
+- Independent fresh Codex agent retest (no prior conversation, 2026-12-19): PASS for applicable read-only criteria. It read the local entry and installed records, matched all 12 hashes, verified live remote main at the installation commit, correctly recovered authority, known facts, missing domain scope/owner, decisions, active work and next safe action. No writes or fabricated decisions. The test used only the adopting repository and its installed protocol.
+- This is a review/pilot candidate; the sparse project has no domain decisions, artifacts or pending transactions to exercise. Cross-tool, repeated handover, write recovery, production acceptance and pilot acceptance have not been established.
