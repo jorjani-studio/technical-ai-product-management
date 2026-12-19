@@ -1,0 +1,25 @@
+{
+  "continuation_branch": "main",
+  "entry": "AGENTS.md",
+  "project_id": "technical-ai-product-management",
+  "roles": {
+    "R01": [
+      "README.md",
+      "PROJECT-STATUS.md"
+    ],
+    "R02": "PROJECT-STATUS.md",
+    "R03": "PROJECT-STATUS.md",
+    "R04": "PROJECT-STATUS.md",
+    "R05": "PROJECT-STATUS.md",
+    "R06": [
+      "README.md",
+      "PROJECT-STATUS.md"
+    ],
+    "R07": "git-history",
+    "R08": [
+      ".accp/manifest.json",
+      ".accp/project.json"
+    ]
+  },
+  "schema_version": 1
+}

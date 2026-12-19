@@ -1,0 +1,22 @@
+{
+  "files": {
+    "Resource-Optimization.md": "ea0e3fd97c2ef99e4192186145d3eba4f722d54493af79fe7fde0c8863f7b4f5",
+    "START.md": "5cd43ef3d6de4429dfa2fff354eb0a18e071ee474436945f322fc9fbd2658d01",
+    "WP01-Information-Architecture.md": "3d42edfe9198245ff55f41ad5604c0d73047b06717189bbad4134a62bbb3222d",
+    "WP02-Knowledge-Management.md": "e07eaaa237538b7e3aa02eace055a21939e785a697da793322c97424afb6f626",
+    "WP03-Decision-Management.md": "673cec3013fdf2bc11fe68abd91fd1228028729684b9a7bced24797ff8ba0a87",
+    "WP04-Activity-Management.md": "640b9991e062977316deabc8021765f113f828adf0bcf68f17d17f7215e25a2f",
+    "WP05-Session-Management.md": "1125d78f3eccb0da457674ef7634d3bdfe74f722e59d584e6aeb7d67f9b875e6",
+    "WP06-Context-Management.md": "1c8a7434ba971fafa3b2d1447d2552be81dc999d5dd3e43a0ec2e871fb5058fc",
+    "WP07-Interruption-Recovery.md": "76bb3d4b0f493f74c42b0b9747854d22cf653aed0c3853e0ca8567290cb3f279",
+    "WP08-Multi-Agent-Coordination.md": "4da7260a1b5e1502a37cbcfc73e0d8853159cd7dca73b9fdb5a32db695455385",
+    "WP09-Installation-Maintenance.md": "56f8e76fd5a27f1f4a2eed5db1dfe8f519a4373cc89575eae5c45baf5ee8e822",
+    "WP10-Validation.md": "601be214d3a65b9f60f955bc455ddce225114be4cf1b7e209645c2e10622f258"
+  },
+  "package_sha256": "f68fe5ad8214a80c4b90b2d2ea4705627518f64cdaa220d31f3fe4e471a6b53d",
+  "schema_version": 1,
+  "source": "https://github.com/jorjani-studio/ai-collaboration-continuity-protocol",
+  "source_ref": "95d415018c2e367ada71337871b2d5e78686d30a",
+  "status": "review-candidate",
+  "version": "0.2.0"
+}
