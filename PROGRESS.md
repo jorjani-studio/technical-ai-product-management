@@ -1,22 +1,18 @@
 # Learning Progress
 
-This is a learner-facing projection. The authoritative ACCP activity and recovery pointer are in [PROJECT-STATUS.md](PROJECT-STATUS.md).
+This learner-facing summary supplements, but does not replace, the authoritative ACCP R01–R08 project records.
 
-| Module | Learning status | Practical proficiency |
+| Module | Guided learning | Practical proficiency |
 |---|---|---|
-| 1. Product Management Foundations | 15/15 lessons discussed; introductory concepts demonstrated through scenarios | Not yet assessed |
-| 2. AI Fundamentals | Not started; Lesson 2.1 introduced but unanswered | Not assessed |
+| 1. Product Management Foundations | 15 lessons studied | Not independently assessed |
+| 2. AI Fundamentals | 9 lessons studied; decision scenarios answered | Not independently assessed |
 | 3. AI Architecture and Engineering | Not started | Not assessed |
 | 4. AI Product Design and Evaluation | Not started | Not assessed |
 | 5. AI Product Development | Not started | Not assessed |
-| 6. Product Launch and Management | Not started | Not assessed |
+| 6. AI Product Launch | Not started | Not assessed |
 
-## Module 1 lesson coverage
+**Learning preferences:** No dates or deadlines; short live lessons; comprehensive written lessons plus a concise professional handbook; decision-based questions rather than writing assignments.
 
-Lessons 1.1–1.15 were discussed in conversation: PM role, discovery, problem statements, segmentation, value proposition, strategy, prioritization, MVP, metrics, PRDs, user stories, roadmap/backlog, risk, stakeholders and lifecycle. The learner answered the decision scenarios; this establishes introductory conceptual exposure, not professional certification or validated mastery.
+**Next:** Module 3, Lesson 3.1, after the owner reviews and publishes the Module 2 documentation.
 
-## Learning preferences
-
-Short lessons; combined structured teaching and professional handbook; no dates, deadlines or writing assignments; use decision scenarios and trade-off discussions. Prepare repository documents on the learner's behalf.
-
-**Next:** Review this package, publish it through the owner's GitHub workflow, then resume Lesson 2.1.
+**Evidence limit:** Correct choices in guided scenarios show introductory conceptual understanding, not independent professional mastery. Product metrics and architecture examples are hypothetical unless explicitly supported by real evidence.
